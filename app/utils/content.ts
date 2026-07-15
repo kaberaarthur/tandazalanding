@@ -76,7 +76,7 @@ export const pppoeIncludes = [
 export const hotspotIncludes = [
   'Just one M-Pesa till number required',
   'Instant auto-connect on payment',
-  'No vouchers or PIN cards to manage',
+  'Automatic vouchers generation',
   'Real-time revenue reporting',
   'Flexible time & data bundles',
   'Zero hardware lock-in',

@@ -1,7 +1,7 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 import tailwindcss from '@tailwindcss/vite'
 
-const siteUrl = 'https://www.tandaza.net'
+const siteUrl = 'https://tandaza.net'
 
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
@@ -33,8 +33,7 @@ export default defineNuxtConfig({
       htmlAttrs: { lang: 'en' },
       titleTemplate: '%s | Tandaza ISP Billing System',
       link: [
-        { rel: 'icon', type: 'image/png', href: '/images/favicon.png' },
-        { rel: 'apple-touch-icon', href: '/images/favicon.png' },
+        { rel: 'icon', type: 'image/x-icon', href: '/images/favicon.ico' },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: 'anonymous' },
         {
@@ -57,6 +56,6 @@ export default defineNuxtConfig({
 
   routeRules: {
     '/**': { prerender: true },
-    '/favicon.ico': { redirect: { to: '/images/favicon.png', statusCode: 301 } },
+    '/favicon.ico': { redirect: { to: '/images/favicon.ico', statusCode: 301 } },
   },
 })
